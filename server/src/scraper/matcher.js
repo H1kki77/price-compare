@@ -1,3 +1,4 @@
+// зіставлення пропозицій мереж з картками товарів
 import { normalizeName } from './normalize.js';
 
 export const SIMILARITY_THRESHOLD = 0.5;

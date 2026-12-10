@@ -1,3 +1,4 @@
+// стан входу користувача, спільний для всіх сторінок
 import { createContext, useContext, useEffect, useState } from 'react';
 import api from './api';
 

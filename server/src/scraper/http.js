@@ -1,3 +1,4 @@
+// запити до сайтів мереж з паузою і повторною спробою
 import axios from 'axios';
 
 const client = axios.create({

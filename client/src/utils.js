@@ -1,3 +1,4 @@
+// форматування цін, фасування і дат
 export function formatPrice(value) {
   if (value === null || value === undefined) return '–';
   return `${Number(value).toFixed(2).replace('.', ',')} ₴`;

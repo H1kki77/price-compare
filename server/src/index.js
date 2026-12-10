@@ -1,3 +1,4 @@
+// сервер API: маршрути, обробка помилок і щоденний збір цін за розкладом
 import 'dotenv/config';
 import express from 'express';
 import cors from 'cors';

@@ -1,3 +1,4 @@
+// кошик і розрахунок його вартості по мережах
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import api, { errorText } from '../api';

@@ -1,3 +1,4 @@
+-- чотири мережі, з яких збираються ціни
 INSERT INTO stores (code, name, website) VALUES
     ('atb',    'АТБ',    'https://www.atbmarket.com'),
     ('silpo',  'Сільпо', 'https://silpo.ua'),

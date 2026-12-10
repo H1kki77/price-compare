@@ -1,3 +1,4 @@
+// маршрути сторінок застосунку
 import { Routes, Route, Navigate } from 'react-router-dom';
 import { useAuth } from './AuthContext';
 import Header from './components/Header';

@@ -1,3 +1,4 @@
+// АТБ: розбір HTML-сторінки пошуку
 import * as cheerio from 'cheerio';
 import { get } from '../http.js';
 import { parsePrice, parsePack } from '../normalize.js';

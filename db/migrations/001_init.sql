@@ -1,3 +1,4 @@
+-- початкова схема бази даних
 CREATE EXTENSION IF NOT EXISTS pg_trgm;
 
 CREATE TABLE users (

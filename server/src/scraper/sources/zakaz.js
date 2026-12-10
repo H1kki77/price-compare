@@ -1,3 +1,4 @@
+// Novus і Ашан: API платформи zakaz.ua
 import { get } from '../http.js';
 import { parsePack } from '../normalize.js';
 

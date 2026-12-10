@@ -1,3 +1,4 @@
+// вхід і реєстрація
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import api, { errorText } from '../api';

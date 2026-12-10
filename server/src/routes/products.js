@@ -1,3 +1,4 @@
+// мережі, категорії, підказки, пошук з фільтрами, картка товару та історія цін
 import { Router } from 'express';
 import { pool } from '../db/pool.js';
 import { requireAuth } from '../middleware/auth.js';

@@ -1,3 +1,4 @@
+// кошик, відстежувані товари та історія розрахунків (лише для авторизованих)
 import { Router } from 'express';
 import { pool, withTransaction } from '../db/pool.js';
 import { requireAuth } from '../middleware/auth.js';

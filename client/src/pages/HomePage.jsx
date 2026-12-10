@@ -1,3 +1,4 @@
+// головна сторінка: пошук, фільтри, сортування і результати
 import { useEffect, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import api, { errorText } from '../api';

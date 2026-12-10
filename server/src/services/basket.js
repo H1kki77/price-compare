@@ -1,3 +1,4 @@
+// розрахунок вартості кошика в кожній мережі
 export function calculateBasket(items, prices, stores) {
   const results = stores.map((store) => {
     let total = 0;

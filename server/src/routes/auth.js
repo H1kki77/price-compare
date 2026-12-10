@@ -1,3 +1,4 @@
+// реєстрація, вхід, дані та зміна профілю користувача
 import { Router } from 'express';
 import bcrypt from 'bcrypt';
 import { pool } from '../db/pool.js';

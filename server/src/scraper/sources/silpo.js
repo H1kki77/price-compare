@@ -1,3 +1,4 @@
+// Сільпо: JSON API сайту мережі
 import { get } from '../http.js';
 import { parsePack } from '../normalize.js';
 

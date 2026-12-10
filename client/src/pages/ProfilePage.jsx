@@ -1,3 +1,4 @@
+// профіль: дані користувача, історія розрахунків і відстежувані товари
 import { useEffect, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import api, { errorText } from '../api';

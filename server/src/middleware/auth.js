@@ -1,3 +1,4 @@
+// створення і перевірка JWT-токена
 import jwt from 'jsonwebtoken';
 
 const SECRET = process.env.JWT_SECRET;

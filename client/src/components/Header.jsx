@@ -1,3 +1,4 @@
+// шапка сайту з навігацією
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { useAuth } from '../AuthContext';
 import { initials } from '../utils';

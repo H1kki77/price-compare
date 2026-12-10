@@ -1,3 +1,4 @@
+// збір цін з усіх мереж: запуск вручну або за розкладом
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';

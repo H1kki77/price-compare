@@ -1,3 +1,4 @@
+// пул з'єднань з PostgreSQL і виконання запитів у транзакції
 import pg from 'pg';
 import 'dotenv/config';
 
